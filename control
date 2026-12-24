@@ -1,0 +1,15 @@
+Package: com.iosdump.appicondance
+Name: AppiconDance
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Maintainer: iosdump
+Author: iosdump
+Section: iosdump-Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.axs.appicondance
+Replaces: com.axs.appicondance
+Icon: file:///var/jb/Library/PreferenceBundles/AxsAppiconDancePrefs.bundle/icon@2x.png
+Architecture: iphoneos-arm64
+Version: 5.2.0-9

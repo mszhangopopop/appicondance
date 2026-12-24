@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = configure ]; then
+    for root in /var/jb ''; do
+        bundle="$root/Library/PreferenceBundles/AxsAppiconDancePrefs.bundle"
+        if [ -d "$bundle" ]; then
+            chmod 755 "$bundle"
+            chmod 644 "$bundle/Info.plist" "$bundle/AxsAppiconDanceRoot.plist" "$bundle/icon@2x.png"
+            chmod 755 "$bundle/AxsAppiconDancePrefs"
+            break
+        fi
+    done
+fi
+
+exit 0
